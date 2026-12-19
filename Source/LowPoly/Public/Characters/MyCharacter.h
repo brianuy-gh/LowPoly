@@ -47,11 +47,14 @@ protected:
 
 private:
 	// Camera boom
-	UPROPERTY(EditAnywhere)
+	UPROPERTY(VisibleAnywhere)
 	TObjectPtr<USpringArmComponent> CameraBoom;
 
 	// View camera
-	UPROPERTY(EditAnywhere)
+	UPROPERTY(VisibleAnywhere)
 	TObjectPtr<UCameraComponent> ViewCamera;
 
+	// Helment
+	UPROPERTY(VisibleAnywhere, Category = Equipment)
+	TObjectPtr<UStaticMeshComponent> Helmet;
 };
